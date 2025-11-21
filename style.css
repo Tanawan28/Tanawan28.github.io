@@ -1,0 +1,21 @@
+h1 {
+    text-align: center; 
+    font-size: 40px;
+}
+
+h2 {
+    text-align: center; 
+    font-size: 30px;
+}
+
+blockquote {
+    text-align: center; 
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+h3 {
+    text-align: center; 
+    font-size: 30px;
+    color: #6495ed;
+}
