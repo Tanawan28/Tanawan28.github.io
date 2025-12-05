@@ -19,3 +19,17 @@ h3 {
     font-size: 30px;
     color: #6495ed;
 }
+
+.card {
+    background-color: #BCD5E3;
+    max-width: 400px;
+    border-radius: 20px;
+    margin: 20px auto;
+    box-shadow: 0 4px 8px gray;
+    padding: 25px;
+    transition: transform 0.3s, background-color 0.3s ease
+}
+
+.card:hover {
+  transform: scale(1.1);
+}
